@@ -28,16 +28,6 @@ My academic research explored the use of graphs to represent and classify text, 
 - 🌍 Lived in Barcelona, Spain, and enjoy exploring new places and cultures.
 - 📚 Curious about new technologies, research, and continuous learning.
 
-
-### GitHub Stats
-<a href="https://github.com/mro15">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=mro15&show_icons=true&theme=tokyonight&count_private=true" />
-</a>
-<a href="https://github.com/mro15?tab=repositories">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mro15&show_icons=true&theme=tokyonight&layout=compact&count_private=true" />
-</a>
-
-
 ### How to contact me:
 
 Send an email to `marcelaribeirooliveira[at]gmail[dot]com`
